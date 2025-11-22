@@ -1,0 +1,88 @@
+1. arabic translation is working but translitration is not working. and i want the arabic to be displayed with tashkeel 
+use PyArabic only for arabic.
+
+Languages: Arabic only (specialized)
+Installation: pip install pyarabic
+Features:
+
+Buckwalter transliteration
+Diacritics (tashkeel) handling
+Text normalization
+Number conversion
+
+2. for other languages
+use polyglot library for translitration
+
+for chinese translation not working first see what is wrong with googletrans or else use cn-translator or paddletrans as fallback
+
+finally add these languages to the load_major_language.py command
+
+. Haitian; Haitian Creole, 
+. Tamil                      
+. Vietnames
+. Telugu                     
+. Croatian                   
+. Hungarian
+. Thai                       
+. Kannada                    
+. Tagalog
+. Armenian                  
+. Hebrew (modern)           
+. Turkish
+. Portuguese                
+. Belarusian                
+. Norwegian Nynorsk
+. Norwegian                 
+. Dutch                     
+. Japanese
+. Albanian                  
+. Bulgarian                 
+. Serbian
+. Swahili                   
+. Swedish                   
+. French
+. Latin                     
+. Czech                     
+. Yiddish
+. Hindi                     
+. Danish                    
+. Finnish
+. German                    
+. Bosnian-Croatian-Serbian  
+. Slovak
+. Persian                   
+. Lithuanian                
+. Slovene
+. Latvian                   
+. Bosnian                   
+. Gujarati
+. Italian                   
+. Icelandic                 
+. Spanish; Castilian
+. Ukrainian                 
+. Georgian                  
+. Urdu
+. Indonesian                
+. Marathi (Marāṭhī)         
+. Korean
+. Galician                  
+. Khmer                     
+. Catalan; Valencian
+. Romanian,Moldavian, 
+. Basque                 
+. Macedonian
+. Russian                   
+. Azerbaijani               
+. Chinese
+. Estonian                  
+. Welsh                     
+. Arabic
+. Bengali                   
+. Amharic                   
+. Irish
+. Malay                     
+. Afrikaans                 
+. Polish
+. Greek, Modern             
+. Esperanto                 
+. Maltese
